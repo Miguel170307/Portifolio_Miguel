@@ -56,8 +56,10 @@
     <script src="js/hero-typing.js" defer></script>
     <script src="js/mouse-accent.js" defer></script>
     <script src="js/script.js" defer></script>
+    <link rel="stylesheet" href="css/portfolio-v2.css" />
+    <script src="js/portfolio-v2.js" defer></script>
   </head>
-  <body>
+  <body class="new">
     <div class="intro-loader" id="introLoader" aria-label="Carregamento do portfólio">
       <div class="intro-loader__inner">
         <div class="intro-loader__logo">&lt;Miguel /&gt;</div>
@@ -114,6 +116,7 @@
     <nav class="menu" id="menu" aria-label="Navegação principal">
       <a href="#inicio">Início</a>
       <a href="#sobre">Sobre mim</a>
+      <a href="#path">Trajetória</a>
       <a href="#projetos">Projetos</a>
       <a href="#habilidades">Habilidades</a>
       <a href="#contato">Contato</a>
@@ -311,5 +314,6 @@
         <a href="https://github.com/Miguel170307" target="_blank" rel="noopener">GitHub</a>
       </p>
     </footer>
+  <dialog id="project" aria-labelledby="pTitle"><button id="closeP">×</button><div id="infoP"></div></dialog>
   </body>
 </html>

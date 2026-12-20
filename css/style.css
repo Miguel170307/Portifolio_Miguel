@@ -98,8 +98,7 @@ img {
 }
 /* a classe "rolou" é adicionada pelo JS quando você desce a página */
 .cabecalho.rolou {
-  background: color-mix(in srgb, var(--fundo) 85%, transparent);
-  backdrop-filter: blur(10px);
+  background: var(--fundo);
   box-shadow: 0 6px 24px rgba(0, 0, 0, 0.25);
 }
 
