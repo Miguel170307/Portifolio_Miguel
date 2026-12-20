@@ -8,10 +8,7 @@
        [1] TÍTULO DA ABA DO NAVEGADOR E DESCRIÇÃO (aparece no Google)
        ============================================================ -->
     <title>Portfólio | Miguel Teixeira</title>
-    <meta
-      name="description"
-      content="Portfólio de Miguel Teixeira, desenvolvedor de software."
-    />
+    <meta name="description" content="Portfólio de Miguel Teixeira, desenvolvedor de software." />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -26,32 +23,64 @@
       document.documentElement.classList.add("js");
     </script>
 
-    <link rel="stylesheet" href="css/style.css" />
-      <meta property="og:type" content="website" />
+    <meta property="og:type" content="website" />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:title" content="Miguel Teixeira | Portfólio" />
-    <meta property="og:description" content="Conheça minha trajetória na tecnologia, habilidades e projetos de desenvolvimento de software." />
+    <meta
+      property="og:description"
+      content="Conheça minha trajetória na tecnologia, habilidades e projetos de desenvolvimento de software."
+    />
     <meta property="og:url" content="https://portifoliomiguel17.vercel.app/" />
-    <meta property="og:image" content="https://portifoliomiguel17.vercel.app/assets/portfolio-social.jpg" />
+    <meta
+      property="og:image"
+      content="https://portifoliomiguel17.vercel.app/assets/portfolio-social.jpg"
+    />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="627" />
     <meta property="og:image:alt" content="Prévia do portfólio de Miguel Teixeira" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Miguel Teixeira | Portfólio" />
-    <meta name="twitter:image" content="https://portifoliomiguel17.vercel.app/assets/portfolio-social.jpg" />
-      <link rel="preload" as="image" href="assets/miguel-embaixadinhas.png" />
+    <meta
+      name="twitter:image"
+      content="https://portifoliomiguel17.vercel.app/assets/portfolio-social.jpg"
+    />
+    <link rel="preload" as="image" href="assets/miguel-embaixadinhas.png" />
+
+    <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/intro.css" />
+    <link rel="stylesheet" href="css/hero-typing.css" />
+    <link rel="stylesheet" href="css/button-hover.css" />
+    <link rel="stylesheet" href="css/mouse-accent.css" />
     <script src="js/intro.js" defer></script>
-      <script src="js/project-previews.js" defer></script>
-      <link rel="stylesheet" href="css/hero-typing.css" />
+    <script src="js/project-previews.js" defer></script>
     <script src="js/hero-typing.js" defer></script>
-      <link rel="stylesheet" href="css/button-hover.css" />
-      <link rel="stylesheet" href="css/mouse-accent.css" />
     <script src="js/mouse-accent.js" defer></script>
+    <script src="js/script.js"></script>
   </head>
   <body>
     <div class="intro-loader" id="introLoader" aria-label="Carregamento do portfólio">
-<div class="intro-loader__inner"><div class="intro-loader__logo">&lt;Miguel /&gt;</div><div class="intro-loader__avatar" role="img" aria-label="Miguel fazendo embaixadinhas alternando as pernas"></div><h2>Só mais uma embaixadinha...</h2><div class="intro-loader__track" role="progressbar" aria-label="Carregando portfólio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="intro-loader__fill"></div></div><p class="intro-loader__status">Carregando meu portfólio</p><button class="intro-loader__skip" type="button">Entrar no portfólio →</button></div></div>
+      <div class="intro-loader__inner">
+        <div class="intro-loader__logo">&lt;Miguel /&gt;</div>
+        <div
+          class="intro-loader__avatar"
+          role="img"
+          aria-label="Miguel fazendo embaixadinhas alternando as pernas"
+        ></div>
+        <h2>Só mais uma embaixadinha...</h2>
+        <div
+          class="intro-loader__track"
+          role="progressbar"
+          aria-label="Carregando portfólio"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow="0"
+        >
+          <div class="intro-loader__fill"></div>
+        </div>
+        <p class="intro-loader__status">Carregando meu portfólio</p>
+        <button class="intro-loader__skip" type="button">Entrar no portfólio →</button>
+      </div>
+    </div>
     <!-- Barra roxa de progresso de rolagem (controlada pelo js/script.js) -->
     <div class="progresso" id="progresso" aria-hidden="true"></div>
 
@@ -59,12 +88,7 @@
        CABEÇALHO
        ============================================================ -->
     <header class="cabecalho" id="cabecalho">
-      <button
-        class="cabecalho__btn"
-        id="btnMenu"
-        aria-label="Abrir menu"
-        aria-expanded="false"
-      >
+      <button class="cabecalho__btn" id="btnMenu" aria-label="Abrir menu" aria-expanded="false">
         <svg
           width="22"
           height="22"
@@ -81,11 +105,7 @@
 
       <a class="cabecalho__titulo" href="#inicio">Portfólio</a>
 
-      <button
-        class="cabecalho__btn"
-        id="btnTema"
-        aria-label="Alternar tema claro e escuro"
-      >
+      <button class="cabecalho__btn" id="btnTema" aria-label="Alternar tema claro e escuro">
         <span class="toggle"><span class="toggle__bolinha"></span></span>
       </button>
     </header>
@@ -113,30 +133,21 @@
 
           <!-- [3] >>> SEU CARGO / TECNOLOGIAS AQUI <<< -->
           <p class="hero__cargo" data-reveal="left">
-            Atualmente estou estudando Desenvolvimento de Software
-            Multiplataforma <br />
+            Atualmente estou estudando Desenvolvimento de Software Multiplataforma <br />
             Estou com foco em Análise e Banco de Dados
           </p>
 
           <div class="hero__botoes" data-reveal="left">
-            <!-- [4] Coloque seu currículo em assets/curriculo.pdf -->
-            <a class="btn btn--cheio" href="/Currículo  (1).pdf" download
-              >Download Currículo</a
-            >
+            <!-- Currículo para download -->
+            <a class="btn btn--cheio" href="assets/curriculo.pdf" download>Download Currículo</a>
             <a class="btn btn--vazado" href="#contato">Entrar em contato</a>
           </div>
         </div>
 
-        <!-- [5] SUA FOTO (fixa)
-             O arquivo fica em Foto Portifolio.jpeg. Para trocar a foto,
-             substitua esse arquivo mantendo o mesmo nome. -->
+        <!-- Foto de perfil -->
         <div class="hero__foto" data-reveal="right">
           <div class="foto">
-            <img
-              class="foto__img"
-              src="Foto%20Portifolio.jpeg"
-              alt="Foto de Miguel"
-            />
+            <img class="foto__img" src="assets/perfil.jpeg" alt="Foto de Miguel" />
           </div>
         </div>
       </section>
@@ -149,10 +160,9 @@
 
         <!-- [6] >>> SEU TEXTO "SOBRE MIM" AQUI <<< -->
         <p class="sobre__texto" data-reveal="up">
-          Este portfólio é um espaço dedicado à apresentação da minha
-          trajetória, ideias e projetos na área de tecnologia. Aqui compartilho
-          meus conhecimentos, exploro novas possibilidades e apresento os
-          projetos que desenvolvo, transformando ideias em soluções por meio da
+          Este portfólio é um espaço dedicado à apresentação da minha trajetória, ideias e projetos
+          na área de tecnologia. Aqui compartilho meus conhecimentos, exploro novas possibilidades e
+          apresento os projetos que desenvolvo, transformando ideias em soluções por meio da
           programação e da inovação.
         </p>
       </section>
@@ -168,29 +178,98 @@
         <h3 class="subtitulo" data-reveal="up">Destaques</h3>
         <div class="grade" data-stagger>
           <article class="card card--destaque" data-reveal="up">
-            <a class="card__preview" href="https://mr-sports-iota.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Abrir MR-SPORTS"><iframe src="assets/previews/mr-sports.html" title="Prévia visual de MR-SPORTS" loading="lazy" sandbox="" tabindex="-1" aria-hidden="true"></iframe></a>
-            <div class="card__info"><h4>MR-SPORTS</h4><p>Loja virtual de artigos esportivos</p></div>
+            <a
+              class="card__preview"
+              href="https://mr-sports-iota.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Abrir MR-SPORTS"
+              ><iframe
+                src="assets/previews/mr-sports.html"
+                title="Prévia visual de MR-SPORTS"
+                loading="lazy"
+                sandbox=""
+                tabindex="-1"
+                aria-hidden="true"
+              ></iframe
+            ></a>
+            <div class="card__info">
+              <h4>MR-SPORTS</h4>
+              <p>Loja virtual de artigos esportivos</p>
+            </div>
             <div class="card__rodape">
               <span>2025 · TCC ETEC</span>
-              <a class="btn btn--cheio btn--pequeno" href="https://mr-sports-iota.vercel.app/" target="_blank" rel="noopener noreferrer">Ver projeto</a>
+              <a
+                class="btn btn--cheio btn--pequeno"
+                href="https://mr-sports-iota.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Ver projeto</a
+              >
             </div>
           </article>
 
           <article class="card card--destaque" data-reveal="up">
-            <a class="card__preview" href="https://miguel-e-pietra.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Nosso Universo"><iframe src="assets/previews/nosso-universo.html" title="Prévia visual de Nosso Universo" loading="lazy" sandbox="" tabindex="-1" aria-hidden="true"></iframe></a>
-            <div class="card__info"><h4>Nosso Universo</h4><p>Miguel &amp; Pietra · Memórias e conexão</p></div>
+            <a
+              class="card__preview"
+              href="https://miguel-e-pietra.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Abrir Nosso Universo"
+              ><iframe
+                src="assets/previews/nosso-universo.html"
+                title="Prévia visual de Nosso Universo"
+                loading="lazy"
+                sandbox=""
+                tabindex="-1"
+                aria-hidden="true"
+              ></iframe
+            ></a>
+            <div class="card__info">
+              <h4>Nosso Universo</h4>
+              <p>Miguel &amp; Pietra · Memórias e conexão</p>
+            </div>
             <div class="card__rodape">
               <span>2026 · Projeto pessoal</span>
-              <a class="btn btn--cheio btn--pequeno" href="https://miguel-e-pietra.vercel.app/" target="_blank" rel="noopener noreferrer">Ver projeto</a>
+              <a
+                class="btn btn--cheio btn--pequeno"
+                href="https://miguel-e-pietra.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Ver projeto</a
+              >
             </div>
           </article>
 
           <article class="card card--destaque" data-reveal="up">
-            <a class="card__preview" href="https://pbrandao06.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Abrir site de Pedro Brandão"><iframe src="assets/previews/pedro-brandao.html" title="Prévia visual do site de Pedro Brandão" loading="lazy" sandbox="" tabindex="-1" aria-hidden="true"></iframe></a>
-            <div class="card__info"><h4>Pedro Brandão</h4><p>Site profissional de tênis de mesa · Aulas, conquistas e contato</p></div>
+            <a
+              class="card__preview"
+              href="https://pbrandao06.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Abrir site de Pedro Brandão"
+              ><iframe
+                src="assets/previews/pedro-brandao.html"
+                title="Prévia visual do site de Pedro Brandão"
+                loading="lazy"
+                sandbox=""
+                tabindex="-1"
+                aria-hidden="true"
+              ></iframe
+            ></a>
+            <div class="card__info">
+              <h4>Pedro Brandão</h4>
+              <p>Site profissional de tênis de mesa · Aulas, conquistas e contato</p>
+            </div>
             <div class="card__rodape">
               <span>2026 · Projeto profissional</span>
-              <a class="btn btn--cheio btn--pequeno" href="https://pbrandao06.vercel.app/" target="_blank" rel="noopener noreferrer">Ver projeto</a>
+              <a
+                class="btn btn--cheio btn--pequeno"
+                href="https://pbrandao06.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Ver projeto</a
+              >
             </div>
           </article>
         </div>
@@ -229,15 +308,9 @@
         <ul class="skills" data-stagger>
           <li class="skill" data-reveal="zoom"><span>HTML5</span><b>H5</b></li>
           <li class="skill" data-reveal="zoom"><span>CSS3</span><b>C3</b></li>
-          <li class="skill" data-reveal="zoom">
-            <span>JavaScript</span><b>JS</b>
-          </li>
-          <li class="skill" data-reveal="zoom">
-            <span>React.js</span><b>Re</b>
-          </li>
-          <li class="skill" data-reveal="zoom">
-            <span>Node.js</span><b>No</b>
-          </li>
+          <li class="skill" data-reveal="zoom"><span>JavaScript</span><b>JS</b></li>
+          <li class="skill" data-reveal="zoom"><span>React.js</span><b>Re</b></li>
+          <li class="skill" data-reveal="zoom"><span>Node.js</span><b>No</b></li>
           <li class="skill" data-reveal="zoom"><span>Figma</span><b>Fi</b></li>
         </ul>
       </section>
@@ -253,21 +326,12 @@
       <p>
         <a href="mailto:migueltfranco@hotmail.com">migueltfranco@hotmail.com</a>
         ·
-        <a
-          href="https://www.linkedin.com/in/miguel-franco-708988295"
-          target="_blank"
-          rel="noopener"
+        <a href="https://www.linkedin.com/in/miguel-franco-708988295" target="_blank" rel="noopener"
           >LinkedIn</a
         >
         ·
-        <a href="https://github.com/Miguel170307" target="_blank" rel="noopener"
-          >GitHub</a
-        >
+        <a href="https://github.com/Miguel170307" target="_blank" rel="noopener">GitHub</a>
       </p>
     </footer>
-
-    <script src="js/script.js"></script>
   </body>
 </html>
-
-
